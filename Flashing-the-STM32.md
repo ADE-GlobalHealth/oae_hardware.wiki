@@ -37,6 +37,8 @@ While the Blue Pill is under external power (i.e. via, USB), connect the SWD pin
 * ST-Link SWCLK (pin 9) to BluePill CLK
 * ST-Link VAPP (pins 1 or 2) to BluePill 3V3
 
+![](https://waterpigs.co.uk/img/blue-black-pill-usb-power-connection.png)
+
 
 
 
