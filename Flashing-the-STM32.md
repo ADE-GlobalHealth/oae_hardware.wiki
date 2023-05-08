@@ -2,11 +2,14 @@ There are many ways to flash code onto a micro-controller. You (like me) might f
 
 Obviously, the first thing to do is Google "flash STM32". This is great, except a lot of the articles are just out of date enough to be very frustrating. I have tried my best to pull from these and add workarounds when necessary. 
 
-# Using Arduino via ST-LINK
+Note: I was using the BluePill (common STM32 dev board) as a playing ground before our OAE boards were assembled. The flashing process may be slightly different, so I have made a note of which board I was using with which technique. 
+
+# Using Arduino via ST-LINK (BluePill)
 
 The easiest, if not most "professional" way to flash code onto an STM32 chip is to use the Arduino IDE. In fact, ST itself provides cores for flashing their chips this way, and it is probably the environment you are most familiar with. 
 
-One thing to note is that I was unable to do this is the most recent version of Arduino IDE. You're more than welcome to try it yourself, but fair warning. 
+Note: I could only get this to work with the old version of Arduino IDE
+
 
 ## Install STM32 Cores
 
