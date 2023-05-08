@@ -14,7 +14,6 @@ In your Arduino IDE, go to **File > Preferences**
 
 Add both URLs below to Additional Board Manager URLs text box:
 
-`
-https://github.com/stm32duino/BoardManagerFiles/raw/main/package_stmicroelectronics_index.json
-http://dan.drown.org/stm32duino/package_STM32duino_index.json`
+`https://github.com/stm32duino/BoardManagerFiles/raw/main/package_stmicroelectronics_index.json
+ http://dan.drown.org/stm32duino/package_STM32duino_index.json`
 
