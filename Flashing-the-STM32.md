@@ -17,3 +17,5 @@ Add both URLs below to Additional Board Manager URLs text box:
 `https://github.com/stm32duino/BoardManagerFiles/raw/main/package_stmicroelectronics_index.json
  http://dan.drown.org/stm32duino/package_STM32duino_index.json`
 
+![](https://giphy.com/gifs/jtOiMr9m84Oa8d710R)
+
