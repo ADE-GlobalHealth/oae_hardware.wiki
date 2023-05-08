@@ -18,5 +18,7 @@ Add both URLs below to Additional Board Manager URLs text box:
  http://dan.drown.org/stm32duino/package_STM32duino_index.json`
 
 
-![](https://giphy.com/gifs/jtOiMr9m84Oa8d710R.gif)
+![](https://giphy.com/embed/jtOiMr9m84Oa8d710R)
+
+<iframe src="https://giphy.com/embed/jtOiMr9m84Oa8d710R" width="480" height="250" frameBorder="0" class="giphy-embed" allowFullScreen></iframe><p><a href="https://giphy.com/gifs/jtOiMr9m84Oa8d710R">via GIPHY</a></p>
 
