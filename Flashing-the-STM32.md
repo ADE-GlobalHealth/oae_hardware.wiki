@@ -28,6 +28,16 @@ Then, go into **Tools**, and make sure of the following:
 * Board: "GenericSTM32F103C6/fake STM32103C8"
 * Upload Method: "STLink"
 
+## Connect STLink
+
+While the Blue Pill is under external power (i.e. via, USB), connect the SWD pins to the STLink like so:
+
+* ST-Link GND to BluePillGround
+* ST-Link SWDIO (pin 7) to BluePill DIO
+* ST-Link SWCLK (pin 9) to BluePill CLK
+* ST-Link VAPP (pins 1 or 2) to BluePill 3V3
+
+
 
 
 
