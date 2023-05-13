@@ -44,7 +44,12 @@ While the Blue Pill is under external power (i.e. via, USB), connect the SWD pin
 Fig.1 - BluePill -> STLink Connections
 </p>
 
+### Sources
 
+* s1
+* s2
+
+# Using OpenLibCM3 via ST-Link (BluePill)
 
 
 
