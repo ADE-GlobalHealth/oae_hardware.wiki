@@ -44,12 +44,92 @@ While the Blue Pill is under external power (i.e. via, USB), connect the SWD pin
 Fig.1 - BluePill -> STLink Connections
 </p>
 
+Now upload your code just like you would with an Arduino!
+
 ### Sources
 
-* s1
-* s2
+* [https://www.sgbotic.com/index.php?dispatch=pages.view&page_id=48](https://www.sgbotic.com/index.php?dispatch=pages.view&page_id=48)
 
-# Using OpenLibCM3 via ST-Link (BluePill)
+
+# Using OpenLibCM3/OpenOCD via ST-Link (BluePill)
+
+**Note: I used Ubuntu 22.04 for this technique**
+
+
+## Install ST-Link Drivers
+
+Please note, I was unable to do this "easily" with Ubuntu's package manager (apt), so I had to build from binaries. You may have a different experience (see source #1). 
+
+Install build tools: 
+
+`sudo apt-get install git make cmake libusb-1.0-0-dev
+sudo apt-get install gcc build-essential`
+
+Download and build ST-Link Utilities:
+
+`cd ~myusername
+mkdir stm32
+cd stm32
+git clone https://github.com/stlink-org/stlink
+cd stlink
+cmake .
+make`
+
+Copy build binaries to their place: 
+
+`cd bin
+sudo cp st-* /usr/local/bin
+cd ../lib
+sudo cp *.so* /lib32`
+
+Then udev rules: 
+
+`sudo cp stlink/config/udev/rules.d/49-stlinkv* /etc/udev/rules.d/`
+
+**Note: udev updates semi-often. If you have problems, that would be a good place to start looking.**
+
+Now, plug the ST-Link device into the USB port, but DON’T CONNECT the target board, then type:
+
+`lsusb`
+
+You should see a USB device registered as ST-LINK/V2 (or similar)
+
+Disconnect from USB and connect to BluePill as in previous example (see Fig.1). Make sure both yellow boot jumpers are set to "Boot 0" position. 
+
+<p align = "center"><img src = "https://pcbwayfile.s3-us-west-2.amazonaws.com/web/20/08/18/1413432311124t.png"></p><p align = "center">
+Fig.2 - Boot Jumpers Set to Flash Position
+</p>
+
+Connect USB and type: 
+
+`st-flash read dummy.bin 0 0xFFFF`
+
+and hope for no errors!
+
+## Install OpenOCD
+
+In your terminal, type: 
+
+`sudo apt install openocd`
+
+## Install VSCode/PlatformIO
+
+Ok this one should be easy, just go to extensions in VSCode and install **PlatformIO** and **C/C++**. Restart VSCode. 
+
+## Set Up Your Workspace/Upload Code
+
+There are some shenanigans in source#2 involving setting up your workspace that only work with the example code in that tutorial, but is a good primer for when you start writing your own code. I recommend following that from here on out. 
+
+**Be warned:** if you try and follow it from the beginning you will most likely run into issues around installing the ST-Link drivers (at least on Linux). 
+
+
+
+### Sources
+
+* [https://github.com/stlink-org/stlink](https://github.com/stlink-org/stlink)
+* [https://www.pcbway.com/blog/technology/Juggling_STM32_Blue_Pill_For_Arduino_Jugglers.html](https://www.pcbway.com/blog/technology/Juggling_STM32_Blue_Pill_For_Arduino_Jugglers.html)
+* [https://freeelectron.ro/installing-st-link-v2-to-flash-stm32-targets-on-linux/](https://freeelectron.ro/installing-st-link-v2-to-flash-stm32-targets-on-linux/)
+
 
 
 
